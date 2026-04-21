@@ -1,0 +1,110 @@
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+#outer-circle{
+    width:500px;
+    height:500px;
+    background:yellow;
+    border-radius:50%;
+    position:relative;
+
+    animation: spin 6s linear infinite;
+}
+@keyframes spin{ from{transform:rotate(0deg);} to{transform:rotate(360deg);} }
+
+#inner-circle{
+    width:120px;
+    height:120px;
+    background:blue;
+    border-radius:50%;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+
+
+
+
+
+.petal{
+    position:absolute;
+    width:80px;
+    height:150px;
+    background:pink;
+    border-radius:50% 50% 0 0;
+    top:50%;
+    left:50%;
+    transform-origin:bottom center;
+}
+#p1{
+    transform:translate(-50%,-100%) rotate(0deg);
+}
+#p2{
+    transform:translate(-50%,-100%) rotate(60deg);
+}
+#p3{
+    transform:translate(-50%,-100%) rotate(120deg);
+}
+#p4{
+    transform:translate(-50%,-100%) rotate(180deg);
+}
+#p5{
+    transform:translate(-50%,-100%) rotate(240deg);
+}
+#p6 {
+    transform: translate(-50%, -100%) rotate(300deg);
+}
+
+@keyframes rotateRangoli {
+    from
+}
+
+.circle{
+    height:100px;
+    width:100px;
+    border-radius: 50%;
+    border:2px solid black;
+}
+
+#inner-circle{
+    background: blue;
+}
+
+.center{
+    top:111px;
+    left:1px;
+    background: darkred;
+    position:absolute;
+}
+#c1{
+    margin-top:1px;
+    background: blue;
+}
+#c2{
+    margin-left: 102px;
+    background: green;
+}
+#c3{
+    margin-left: -101px;
+    margin-top: -81px;
+    background: yellow;
+}
+
+#c4{
+    margin-top: -8px;
+    background: deeppink;
+}
+
+@keyframes rotateRangoli {
+    from{
+        transform: rotate(0deg);
+    }to{
+    transform: rotate(360deg);
+         }
+
+}
+
